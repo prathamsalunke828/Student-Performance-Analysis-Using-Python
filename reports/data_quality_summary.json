@@ -1,0 +1,23 @@
+{
+  "raw_rows": 1203,
+  "raw_duplicates": 3,
+  "raw_missing_cells": 15,
+  "invalid_values": {
+    "age": 0,
+    "attendance_pct": 1,
+    "assignment_score": 0,
+    "exam_score": 1,
+    "final_score": 0,
+    "study_hours_per_week": 0
+  },
+  "missing_before_imputation": {
+    "gender": 2,
+    "department": 2,
+    "attendance_pct": 9,
+    "assignment_score": 3,
+    "exam_score": 1
+  },
+  "clean_rows": 1200,
+  "remaining_missing_cells": 0,
+  "duplicate_rows_removed": 3
+}
